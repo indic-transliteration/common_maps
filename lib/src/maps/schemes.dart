@@ -3247,6 +3247,9 @@ void initSchemesData() {
   },
   "alternates": {
     "র": ["ৰ"],
+    "ড়": ["ড়"],
+    "ঢ়": ["ঢ়"],
+    "য়": ["য়"],
   },
 };
   schemeTypes["bengali"] = false;
@@ -3491,6 +3494,11 @@ void initSchemesData() {
   },
   "approximate_symbols": {
     "ॐ": "ওঁ",
+  },
+  "alternates": {
+    "ড়": ["ড়"],
+    "ঢ়": ["ঢ়"],
+    "য়": ["য়"],
   },
 };
   schemeTypes["assamese"] = false;

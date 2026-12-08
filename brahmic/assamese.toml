@@ -124,3 +124,8 @@
 
 [approximate_symbols]
 "ॐ" = "ওঁ"
+
+[alternates]
+"ড়" = ["ড\u09bc"]
+"ঢ়" = ["ঢ\u09bc"]
+"য়" = ["য\u09bc"]
