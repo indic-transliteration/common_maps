@@ -3250,6 +3250,8 @@ void initSchemesData() {
     "ড়": ["ড়"],
     "ঢ়": ["ঢ়"],
     "য়": ["য়"],
+    "ো": ["ো"],
+    "ৌ": ["ৌ"],
   },
 };
   schemeTypes["bengali"] = false;
@@ -3499,6 +3501,8 @@ void initSchemesData() {
     "ড়": ["ড়"],
     "ঢ়": ["ঢ়"],
     "য়": ["য়"],
+    "ো": ["ো"],
+    "ৌ": ["ৌ"],
   },
 };
   schemeTypes["assamese"] = false;
@@ -3615,6 +3619,12 @@ void initSchemesData() {
     "ऱ": "ற",
     "ऴ": "ழ",
     "ऩ": "ன",
+  },
+  "alternates": {
+    "ஔ": ["ஔ"],
+    "ொ": ["ொ"],
+    "ோ": ["ோ"],
+    "ௌ": ["ௌ"],
   },
 };
   schemeTypes["tamil_subscripted"] = false;
@@ -4184,6 +4194,9 @@ void initSchemesData() {
     "य़": "യ",
     "ऱ": "ര",
   },
+  "alternates": {
+    "ോ": ["ോ"],
+  },
 };
   schemeTypes["grantha_pandya"] = false;
   schemesData["sora_sompeng"] = {
@@ -4613,6 +4626,11 @@ void initSchemesData() {
     "ऱ": "റ",
     "ऴ": "ഴ",
   },
+  "alternates": {
+    "ൊ": ["ൊ"],
+    "ോ": ["ോ"],
+    "ൌ": ["ൌ"],
+  },
 };
   schemeTypes["malayalam"] = false;
   schemesData["devanagari"] = {
@@ -4900,6 +4918,12 @@ void initSchemesData() {
     "य़": "ய",
     "ऱ": "ற",
   },
+  "alternates": {
+    "ஔ": ["ஔ"],
+    "ொ": ["ொ"],
+    "ோ": ["ோ"],
+    "ௌ": ["ௌ"],
+  },
 };
   schemeTypes["vattelutu"] = false;
   schemesData["rohingya"] = {
@@ -5104,6 +5128,12 @@ void initSchemesData() {
   },
   "candra": {
     "ॅ": "ැ",
+  },
+  "alternates": {
+    "ේ": ["ේ"],
+    "ො": ["ො"],
+    "ෝ": ["ෝ"],
+    "ෞ": ["ෞ"],
   },
 };
   schemeTypes["sinhala"] = false;
@@ -5332,6 +5362,14 @@ void initSchemesData() {
     "फ़": "ཕ༹",
     "य़": "ཡ༹",
     "ऱ": "ར༹",
+  },
+  "alternates": {
+    "གྷ": ["གྷ"],
+    "ཛྷ": ["ཛྷ"],
+    "ཌྷ": ["ཌྷ"],
+    "དྷ": ["དྷ"],
+    "བྷ": ["བྷ"],
+    "ཌྷ༹": ["ཌྷ༹"],
   },
 };
   schemeTypes["tibetan"] = false;
@@ -5796,7 +5834,9 @@ void initSchemesData() {
     "ऱ": "𑌰𑌼",
   },
   "alternates": {
-    "𑍌": ["𑍗"],
+    "𑍌": ["𑍗", "𑍌"],
+    "𑍋𑌀": ["𑍋𑌀"],
+    "𑍋": ["𑍋"],
   },
 };
   schemeTypes["grantha"] = false;
@@ -6040,6 +6080,12 @@ void initSchemesData() {
     "ऴ": "ழ",
     "ऩ": "ன",
   },
+  "alternates": {
+    "ஔ": ["ஔ"],
+    "ொ": ["ொ"],
+    "ோ": ["ோ"],
+    "ௌ": ["ௌ"],
+  },
 };
   schemeTypes["tamil"] = false;
   schemesData["nandinagari"] = {
@@ -6263,6 +6309,18 @@ void initSchemesData() {
     "फ़": "ᬧ᬴",
     "य़": "ᬬ᬴",
     "ऱ": "ᬭ᬴",
+  },
+  "alternates": {
+    "ᬆ": ["ᬆ"],
+    "ᬈ": ["ᬈ"],
+    "ᬊ": ["ᬊ"],
+    "ᬌ": ["ᬌ"],
+    "ᬎ": ["ᬎ"],
+    "ᬒ": ["ᬒ"],
+    "ᬻ": ["ᬻ"],
+    "ᬽ": ["ᬽ"],
+    "ᭀ": ["ᭀ"],
+    "ᭁ": ["ᭁ"],
   },
 };
   schemeTypes["balinese"] = false;
@@ -6729,6 +6787,9 @@ void initSchemesData() {
     "य़": "ယ",
     "ऱ": "ရ",
   },
+  "alternates": {
+    "ဦ": ["ဦ"],
+  },
 };
   schemeTypes["burmese"] = false;
   schemesData["newa"] = {
@@ -7186,6 +7247,12 @@ void initSchemesData() {
     "ऴ": "ழ",
     "ऩ": "ன",
   },
+  "alternates": {
+    "ஔ": ["ஔ"],
+    "ொ": ["ொ"],
+    "ோ": ["ோ"],
+    "ௌ": ["ௌ"],
+  },
 };
   schemeTypes["tamil_superscripted"] = false;
   schemesData["wancho"] = {
@@ -7413,6 +7480,9 @@ void initSchemesData() {
     "ऴ": "ఴ",
     "ऩ": "",
   },
+  "alternates": {
+    "ై": ["ై"],
+  },
 };
   schemeTypes["telugu"] = false;
   schemesData["khom_thai"] = {
@@ -7633,6 +7703,11 @@ void initSchemesData() {
   },
   "alternates": {
     "ಜ಼": ["ಸ಼"],
+    "ೀ": ["ೀ"],
+    "ೇ": ["ೇ"],
+    "ೈ": ["ೈ"],
+    "ೊ": ["ೊ"],
+    "ೋ": ["ೋ"],
   },
 };
   schemeTypes["kannada"] = false;
@@ -7747,6 +7822,10 @@ void initSchemesData() {
     "फ़": "𑖣𑗀",
     "य़": "𑖧𑗀",
     "ऱ": "𑖨𑗀",
+  },
+  "alternates": {
+    "𑖺": ["𑖺"],
+    "𑖻": ["𑖻"],
   },
 };
   schemeTypes["siddham"] = false;
@@ -8668,6 +8747,9 @@ void initSchemesData() {
     "फ़": "فَ",
     "य़": "یَ",
     "ऱ": "رَ",
+  },
+  "alternates": {
+    "آ": ["آ"],
   },
 };
   schemeTypes["urdu"] = false;
@@ -9654,6 +9736,11 @@ void initSchemesData() {
     "य़": "𑒨𑓃",
     "ऱ": "𑒩",
   },
+  "alternates": {
+    "𑒻": ["𑒻"],
+    "𑒼": ["𑒼"],
+    "𑒾": ["𑒾"],
+  },
 };
   schemeTypes["tirhuta_maithili"] = false;
   schemesData["tamil_extended"] = {
@@ -9769,6 +9856,12 @@ void initSchemesData() {
     "ऱ": "ற",
     "ऴ": "ழ",
     "ऩ": "ன",
+  },
+  "alternates": {
+    "ஔ": ["ஔ"],
+    "ொ": ["ொ"],
+    "ோ": ["ோ"],
+    "ௌ": ["ௌ"],
   },
 };
   schemeTypes["tamil_extended"] = false;
@@ -9898,6 +9991,9 @@ void initSchemesData() {
   "alternates": {
     "ଡ଼": ["ଡ଼"],
     "ଢ଼": ["ଢ଼"],
+    "ୈ": ["ୈ"],
+    "ୋ": ["ୋ"],
+    "ୌ": ["ୌ"],
   },
 };
   schemeTypes["oriya"] = false;
