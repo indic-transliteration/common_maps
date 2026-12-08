@@ -16,13 +16,14 @@ jobs:
     name: Run release scripts
 #    needs: prerelease
     steps:
-      - uses : actions/checkout@master
+      - uses : actions/checkout@v7
         with:
           submodules: true
           fetch-depth: 1
-      - name : Use Node.js version ${{ matrix.node-version }}
-        uses : actions/setup-node@v3
+      - name : Use Node.js version 22.x
+        uses : actions/setup-node@v7
         with :
+          node-version: 22.x
           registry-url: https://registry.npmjs.org/
 
       - name : Install dependencies
