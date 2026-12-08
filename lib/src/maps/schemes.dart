@@ -5900,6 +5900,15 @@ void initSchemesData() {
   },
   "alternates": {
     "ਂ": ["ੰ"],
+    "ਸ਼": ["ਸ਼"],
+    "ਸ਼਼": ["ਸ਼਼"],
+    "ਕ੍ਸ਼": ["ਕ੍ਸ਼"],
+    "ਲ਼": ["ਲ਼"],
+    "ਲ਼਼": ["ਲ਼਼"],
+    "ਖ਼": ["ਖ਼"],
+    "ਗ਼": ["ਗ਼"],
+    "ਜ਼": ["ਜ਼"],
+    "ਫ਼": ["ਫ਼"],
   },
   "extra_consonants": {
     "क़": "ਕ਼",
@@ -8774,6 +8783,9 @@ void initSchemesData() {
     "फ़": "𑂤",
     "य़": "𑂨",
   },
+  "alternates": {
+    "𑂫": ["𑂫"],
+  },
 };
   schemeTypes["kaithi"] = false;
   schemesData["lao"] = {
@@ -9882,6 +9894,10 @@ void initSchemesData() {
     "य़": "ୟ",
     "ऱ": "ର଼",
     "ऴ": "ଳ଼",
+  },
+  "alternates": {
+    "ଡ଼": ["ଡ଼"],
+    "ଢ଼": ["ଢ଼"],
   },
 };
   schemeTypes["oriya"] = false;
