@@ -32,14 +32,14 @@ def get_all_schemes():
     # Load Roman schemes
     roman_dir = COMMON_MAPS_DIR / "roman"
     if roman_dir.exists():
-        for f in roman_dir.glob("*.toml"):
+        for f in sorted(roman_dir.glob("*.toml")):
             name = f.stem
             schemes[name] = {'data': load_toml_file(f), 'type': 'roman'}
     
     # Load Brahmic schemes
     brahmic_dir = COMMON_MAPS_DIR / "brahmic"
     if brahmic_dir.exists():
-        for f in brahmic_dir.glob("*.toml"):
+        for f in sorted(brahmic_dir.glob("*.toml")):
             name = f.stem
             schemes[name] = {'data': load_toml_file(f), 'type': 'brahmic'}
     
